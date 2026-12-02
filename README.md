@@ -6,10 +6,10 @@ and egui interface, packaged as a NativeActivity APK for sideloading on arm64 de
 | | |
 |---|---|
 | Upstream project | [`storytold/cadcraft`](https://github.com/storytold/cadcraft) — Apache-2.0 OR MIT |
-| Pinned commit | `7526dc62` (upstream version `0.20.1`) |
+| Pinned commit | `8c0f7658a3cadea9c9b303bd1cc80b5108328bc6` (upstream version `0.21.0`) |
 | Android package | `ai.storyteller.cadcraft` |
-| Published APK | `cadcraft-0.20.1-arm64-v8a-20261118.apk` — 16.9 MiB, arm64-v8a, signed (2026-11-18) |
-| APK sha256 | `bc419ce612a7394240c0b58afef03c2a774f3b14d441fe2f456ba39d4bcb8595` |
+| Published APK | `cadcraft-0.21.0-arm64-v8a-20261202.apk` — 25.1 MiB, arm64-v8a, signed (2026-12-02) |
+| APK sha256 | `70c065a2858307dcb83df1ad9dd94e12471710cb1c427dd38dba4f72141097ee` |
 | Upstream files changed | 2 files — see [`patches/`](patches/) |
 | New port crate | `apps/cadcraft-android/` — 1,206 lines of Rust plus resources |
 
@@ -57,7 +57,7 @@ on the `.so` inside the APK.
 ## Install
 
 ```bash
-adb install -r cadcraft-0.20.1-arm64-v8a-20261118.apk
+adb install -r cadcraft-0.21.0-arm64-v8a-20261202.apk
 ```
 or copy the APK to the device and open it (installing from unknown sources must be allowed).
 

@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-02 — Upstream 0.21.0
+
+| | |
+|---|---|
+| APK | `cadcraft-0.21.0-arm64-v8a-20261202.apk` — sha256 `70c065a2858307dcb83df1ad9dd94e12471710cb1c427dd38dba4f72141097ee` (built 2026-12-02, locally signed) |
+| Upstream pin | `8c0f7658a3cadea9c9b303bd1cc80b5108328bc6` — tag `v0.21.0` |
+| Package | `ai.storyteller.cadcraft` — versionName `0.21.0`, versionCode `16782592`, minSdk 26, targetSdk 35 |
+| ABI | `arm64-v8a` only |
+| ELF page alignment | `0x4000` (16 KB) — Android 16 compatible |
+
+### Changed
+- Re-ported to upstream `0.21.0` (major bump). Port patch re-applied against the new tag and
+  regenerated; the port keeps file pickers, share intents, clipboard, text input/IME and mouse
+  buttons, plus the vendor/winit physical-mouse fix (an external mouse's right button is a real
+  secondary click).
+
 ## 2026-11-18 — Physical mouse: the right button is a real secondary click
 
 | | |
