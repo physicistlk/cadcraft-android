@@ -249,6 +249,9 @@ impl eframe::App for Shell {
         // presses here (see `clipboard::shortcuts`).
         clipboard::shortcuts(raw);
         self.inner.raw_input_hook(ctx, raw);
+        // Then the runtime's per-frame input (as the desktop shell's `raw_input_hook` does):
+        // it carries the command catalog with every command's label and icon.
+        self.inner.before_input(ctx);
     }
 
     fn ui(&mut self, ui: &mut egui::Ui, frame: &mut eframe::Frame) {

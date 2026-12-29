@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-27 — Upstream 0.22.1
+
+| | |
+|---|---|
+| APK | `cadcraft-0.22.1-arm64-v8a-20261227.apk` — sha256 `c330a2bb2cdea22b31c9d4f52139f822c9f9ebf9c788086146785c812b83ce45` (29.0 MiB, built 2026-12-27, locally signed) |
+| Upstream pin | `298515c692d8e90ad93683275c3fbb76b3a4a687` — tag `v0.22.1` (was `0.21.0`) |
+| Package | `ai.storyteller.cadcraft` — versionName `0.22.1`, versionCode `16782849`, minSdk 26, targetSdk 35 |
+| ABI | `arm64-v8a` only |
+| ELF page alignment | `0x4000` (16 KB) — Android 16 compatible |
+
+### Changed
+- Re-ported to upstream `0.22.1`. See `patches/` and `apps/cadcraft-android/` for the regenerated Android layer.
+
 ## 2026-12-02 — Upstream 0.21.0
 
 | | |
